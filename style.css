@@ -1,0 +1,260 @@
+
+/* جبت الخط من  google fonts */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+
+*{
+    font-family: "Cairo", sans-serif;
+  
+}
+
+/* carousel */
+.carousel-inner img{
+
+height:100vh;
+
+}
+.carousel-caption{
+
+background-color: rgb(1, 125, 191,0.4);
+border-radius:20px;
+bottom: 6rem;
+padding: 30px;
+}
+
+.carousel-caption:hover{
+
+    background-color: rgba(22, 70, 201, 0.4);
+transition: all ease .7s;
+    }
+
+    .carousel-caption h2{
+
+    margin-bottom: 20px;
+        }
+        
+        
+.btn-dark:hover{
+
+ background-color: crimson !important;
+ border-radius:20px ;
+ transition: all ease .7s;
+ border:1px solid crimson;
+}
+
+.angelsicon{
+color:#0D6EFD;
+font-size:25px ;
+
+}
+
+.carousel-indicators button{
+
+    background-color: #0D6EFD !important;
+    width: 15px !important;
+    height: 15px !important;
+    border-radius: 50% !important;
+    
+}
+
+/* Offcanvas */
+.offcanimg{
+
+width: 250px;
+height: 300px;
+
+
+}
+
+.offcanimg:hover{
+
+    transform:scale(1.1);
+    transition: all ease 1s;
+    cursor: pointer;
+
+    
+    }
+
+.offcanfp{
+color: #0D6EFD;
+font-weight: bolder;
+
+
+}
+
+
+
+
+
+/* productSection */
+.header-border{
+
+border-bottom: solid crimson 3px;
+padding-bottom: 5px;
+
+}
+
+.btn-product:hover{
+
+    background-color: crimson !important;
+    border-radius:20px ;
+    transition: all ease .7s;
+    border:1px solid crimson;
+
+}
+
+.card img{
+height: 250px;
+width: 100%;
+
+}
+
+.card img:hover{
+    transform:scale(1.1);
+    transition: all ease 1s;
+    cursor: pointer;
+    
+    }
+
+.card{
+
+/*  اي حاجه تطلع برا الديف اخفيها  */
+    overflow: hidden;
+
+    }
+
+
+ /* contuctUs  */
+
+.contuct{
+ background: url(images/cov12.jpg);
+background-attachment: fixed;
+/* background-repeat: no-repeat; */
+width: 100%;
+height:70vh;
+}
+
+.conbtn{
+/* border-top-right-radius: 0% !important;
+border-bottom-right-radius: 0% !important;
+border-top-left-radius: 20% !important;
+border-bottom-left-radius: 20% !important;
+width: 150px !important; */
+width: 150px !important;
+border-radius: 20px 0px 0px 20px !important;
+}
+
+
+.contuctcaption{
+    background-color:#0D6EFD;
+    border-radius:20px;
+    padding: 30px;
+
+}
+.input-group input{
+
+    border-radius: 0% !important;
+}
+
+
+/* order */
+.secorder{
+
+    border:solid 1px #EFF0F3 ;
+  
+
+}
+
+/* best seller  */
+
+.best-img:hover{
+    transform: rotate(5deg) scale(1.1);;
+transition: all ease 1s;
+cursor: pointer;
+}
+
+.best-seller{
+
+background-color: #F8F9FA;
+border-radius: 20px;
+}
+
+.best-seller:hover{
+
+    background-color: #EFF0F3;
+  
+    }
+
+.border-left{
+
+border-left: solid 1px #c5cbde;
+
+
+
+}
+
+/* contruct */
+
+.collapse-body{
+    background-color: #EFF0F3;
+}
+
+/*   ساعات مبقدرش اعدل علي صفات معينه لو اديت كلاس من عندي ففي الحاله دي بضطر اعدل علي الكلاس اللي في البوتستراب نفسه */
+.accordion .accordion-button{
+background-color:#0D6EFD !important; 
+color: white;
+/* text-align: center; */
+display: flex !important;
+justify-content: center !important;
+}
+.accordion-button::after{
+
+display: none !important;
+
+}
+
+
+
+
+
+
+/* our service */
+
+.hr{
+
+    color:#c5cbde;
+}
+
+/* scoll bar */
+
+
+/* width */
+::-webkit-scrollbar {
+    width: 13px;
+  }
+  
+  /* Track */
+  ::-webkit-scrollbar-track {
+    box-shadow: inset 0 0 2px #0D6EFD; 
+    /* border-radius: 10px; */
+  }
+   
+  /* Handle */
+  ::-webkit-scrollbar-thumb {
+    background: pink; 
+    border-radius: 5px;
+  }
+  
+  /* Handle on hover */
+  
+  /* ::-webkit-scrollbar-thumb:hover {
+    background: #b30000; 
+  } */
+  
+
+
+
+    /* overall */
+
+.transparent-text {
+        opacity: 0.5; /* 0 = شفاف تمامًا، 1 = غير شفاف */
+    }
